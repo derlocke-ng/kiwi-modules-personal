@@ -3,7 +3,7 @@ schema_version: "1.0"
 module:
   name: smartfritz
   title: smartfritz
-  version: 0.2.1
+  version: 0.3.0
   description: "Light schedules and grow history for plugs on a FRITZ!Box, behind the reverse proxy"
   category: productivity
   node_types: [node]
@@ -91,4 +91,4 @@ settings:
     label: Image
     help: "smartfritz's own image (github.com/derlocke-ng/smartfritz), pinned by version."
     group: Advanced
-    default: ghcr.io/derlocke-ng/smartfritz:0.2.0
+    default: ghcr.io/derlocke-ng/smartfritz:0.3.0
